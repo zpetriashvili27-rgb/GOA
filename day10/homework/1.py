@@ -1,0 +1,10 @@
+14 > 20#false
+9 < 15#true
+12 == 12#true
+7 != 7#flase
+25 >= 25#true
+8 <= 3#flase
+100 > 50#true
+-4 < 0#true
+19 != 11#true
+6 >= 10#flase
